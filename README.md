@@ -96,8 +96,8 @@ InterviewX operates using specialized AI agents built on **FastAPI** and powered
 This project is officially branded for **Vignan's Foundation for Science, Technology & Research**. All authentication and dashboard layouts utilize the university's official design language and visual identity.
 
 ## 👨‍💻 Author
-**Rawhan Ramzi Mohammed**
-[GitHub Profile](https://github.com/Rawhan1819) | [LinkedIn](https://www.linkedin.com/in/rawhan-ramzi-mohammed-42861a257/)
+**Thippareddy Yashaswini**
+[GitHub Profile](https://github.com/Yashu03) 
 
 ---
 *InterviewX - Empowering the next generation of engineers through Agentic AI.*
